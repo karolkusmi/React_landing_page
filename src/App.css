@@ -1,0 +1,8 @@
+.card {
+  padding: 2em;
+}
+
+body {
+  background-image: url('https://cdn.pixabay.com/photo/2020/06/02/05/39/barley-5249498_1280.jpg');
+  background-size: cover;
+}
